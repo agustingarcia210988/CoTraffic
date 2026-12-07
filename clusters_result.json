@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:20:41+00:00",
+  "generated_at": "2026-12-07T22:44:07+00:00",
   "total_clusters": 25,
   "clusters": [
     {
@@ -91,53 +91,20 @@
       "audiencia_objetivo": "B2B",
       "startups": [
         {
-          "id": "23958",
-          "nombre": "Abstra",
-          "categoria": "Engineering, Product and Design",
-          "descripcion": "Automate finance operations with AI Abstra is a platform that allows finance teams to build, run, and automate their workflows using AI.\r\n\r\nInstead of relying on spreadsheets, ERPs, and manual processes, teams can create programmable workflows for tasks like reporting, reconciliations, approvals, and integrations with systems like SAP.\r\n\r\nWe provide a developer-friendly environment where finance and technical teams can turn business processes into code, connect to their existing tools, and run everything in a controlled, auditable way.\r\n\r\nOur goal is to become the operating system for finance operations, where workflows are not static or manual, but versioned, automated, and continuously improved.",
-          "tags": [
-            "SaaS",
-            "Finance",
-            "B2B",
-            "Automation",
-            "AI",
-            "YC Summer 2021"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://abstra.io",
-          "equipo": 18
-        },
-        {
-          "id": "27983",
-          "nombre": "Retape",
-          "categoria": "Sales",
-          "descripcion": "AI Operating System for Debt Settlement We're building an AI Operating System for DSCs. This includes a set of AI agents that can work together to complete a workflow end to end.",
-          "tags": [
-            "Generative AI",
-            "SaaS",
-            "Finance",
-            "B2B",
-            "YC Winter 2023"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.retape.ai/",
-          "equipo": 3
-        },
-        {
-          "id": "30513",
-          "nombre": "Eloquent AI",
+          "id": "29071",
+          "nombre": "Cedalio",
           "categoria": "B2B",
-          "descripcion": "The AI Operator for Financial Services We automate complex, regulated operations in financial services—no APIs, no engineering required.\r\nWe hit $500K ARR in just four weeks because customers deploy instantly.\r\nOur AI Operator learns by observing existing workflows and SOPs, securely controlling browser and desktop applications to automate up to 96% of tasks.",
+          "descripcion": "AI agents that automate AP, procurement, and finance Cedalio is the AI agent platform for the Office of the CFO. We automate procurement, AP, and the data flows behind them — from invoice intake to 3-way match to payment — so finance teams stop doing the work and start governing it.",
           "tags": [
             "Fintech",
-            "B2B",
-            "Enterprise",
+            "Finance",
+            "Data Engineering",
             "AI",
-            "YC Spring 2025"
+            "YC Summer 2023"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://www.eloquentai.co/",
-          "equipo": 5
+          "url": "https://cedalio.com/",
+          "equipo": 6
         },
         {
           "id": "30716",
@@ -169,10 +136,43 @@
           "audiencia_objetivo": "B2B",
           "url": "https://cifrato.ai",
           "equipo": 17
+        },
+        {
+          "id": "23958",
+          "nombre": "Abstra",
+          "categoria": "Engineering, Product and Design",
+          "descripcion": "Automate finance operations with AI Abstra is a platform that allows finance teams to build, run, and automate their workflows using AI.\r\n\r\nInstead of relying on spreadsheets, ERPs, and manual processes, teams can create programmable workflows for tasks like reporting, reconciliations, approvals, and integrations with systems like SAP.\r\n\r\nWe provide a developer-friendly environment where finance and technical teams can turn business processes into code, connect to their existing tools, and run everything in a controlled, auditable way.\r\n\r\nOur goal is to become the operating system for finance operations, where workflows are not static or manual, but versioned, automated, and continuously improved.",
+          "tags": [
+            "SaaS",
+            "Finance",
+            "B2B",
+            "Automation",
+            "AI",
+            "YC Summer 2021"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://abstra.io",
+          "equipo": 18
+        },
+        {
+          "id": "27983",
+          "nombre": "Retape",
+          "categoria": "Sales",
+          "descripcion": "AI Operating System for Debt Settlement We're building an AI Operating System for DSCs. This includes a set of AI agents that can work together to complete a workflow end to end.",
+          "tags": [
+            "Generative AI",
+            "SaaS",
+            "Finance",
+            "B2B",
+            "YC Winter 2023"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.retape.ai/",
+          "equipo": 3
         }
       ],
-      "complementarity_score": 0.7119,
-      "rationale": "Herramientas complementarias para B2B: Engineering, Product and Design, Sales, B2B, Finance and Accounting, Operations",
+      "complementarity_score": 0.7079,
+      "rationale": "Herramientas complementarias para B2B: B2B, Finance and Accounting, Operations, Engineering, Product and Design, Sales",
       "size": 5
     },
     {
@@ -282,7 +282,7 @@
           ],
           "audiencia_objetivo": "B2B",
           "url": "https://luthor.ai",
-          "equipo": 3
+          "equipo": 6
         },
         {
           "id": "30239",
@@ -694,94 +694,6 @@
       "audiencia_objetivo": "B2B",
       "startups": [
         {
-          "id": "29395",
-          "nombre": "Clarum",
-          "categoria": "Finance and Accounting",
-          "descripcion": "AI agents for private market diligence, monitoring, and reporting Clarum automates diligence, monitoring, and reporting for private market investors. Our AI agents learn how each firm works and automate their process end to end. Everything is individualized (checklists, templates, scoring models) and adapts as your process changes.\r\n\r\nClarum also acts as a self-updating knowledge base across every document your firm has ever seen, connecting dots no analyst could.",
-          "tags": [
-            "Fintech",
-            "SaaS",
-            "Finance",
-            "B2B",
-            "AI",
-            "YC Winter 2024"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://clarum.ai",
-          "equipo": 2
-        },
-        {
-          "id": "30439",
-          "nombre": "Clarm",
-          "categoria": "Productivity",
-          "descripcion": "Build governed AI agents on your own data, without code Clarm Atlas 10xes productivity for non-technical operators in high-trust, regulated teams - banks, healthcare, insurance, publicly listed companies - by letting them build their own, fully governed AI agents. Teams build agents on their own approved data: every answer cites its source, all primitives are deterministic and highly governable, every action is logged for audit, and you bring your own AI model.",
-          "tags": [
-            "Sales",
-            "Marketing",
-            "Customer Support",
-            "AI",
-            "YC Spring 2025"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.clarm.com",
-          "equipo": 2
-        },
-        {
-          "id": "30406",
-          "nombre": "BitBoard",
-          "categoria": "Analytics",
-          "descripcion": "Let your agent build dashboards and reporting. Data analysis with AI agents is great until you realize you want to set up a recurring report or collaborate with your team. We built an agent-first workbook so you don’t have to roll your own dashboards or fumble around in a rigid BI tool.\r\n\r\nConnect your agent of choice to BitBoard and it can generate connected charts, SQL, code, and commentary in a notebook-style UI you can share with your team.",
-          "tags": [
-            "B2B",
-            "Analytics",
-            "Data Visualization",
-            "AI",
-            "YC Spring 2025"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://bitboard.work",
-          "equipo": 2
-        },
-        {
-          "id": "28884",
-          "nombre": "Dialtone",
-          "categoria": "B2B",
-          "descripcion": "AI Agents for Enterprises Connect agentic workflows to all your existing software and data. 100+ first party data, action, and event connectors for the tools and services you already use. Easily configurable custom connectors for your enterprise’s proprietary systems, enterprise grade security, and dedicated infrastructure.",
-          "tags": [
-            "B2B",
-            "AI",
-            "YC Summer 2023"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://usedialtone.com",
-          "equipo": 2
-        },
-        {
-          "id": "30906",
-          "nombre": "Agentic Fabriq",
-          "categoria": "Security",
-          "descripcion": "The control plane for AI agents. Agentic Fabriq helps companies securely manage what AI agents can access and do across business tools, data, and teams. We give each agent an identity, scoped permissions, approval flows, and audit logs, so employees and customer-facing workflows can use agents without relying on shared API keys, overbroad service accounts, or one-off integrations.",
-          "tags": [
-            "B2B",
-            "Identity",
-            "Cybersecurity",
-            "AI",
-            "YC Winter 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.agenticfabriq.com",
-          "equipo": 2
-        }
-      ],
-      "complementarity_score": 0.6643,
-      "rationale": "Herramientas complementarias para B2B: Finance and Accounting, Productivity, Analytics, B2B, Security",
-      "size": 5
-    },
-    {
-      "cluster_id": "cluster_b2b_10",
-      "audiencia_objetivo": "B2B",
-      "startups": [
-        {
           "id": "29399",
           "nombre": "Centauri AI",
           "categoria": "B2B",
@@ -862,7 +774,7 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_11",
+      "cluster_id": "cluster_b2b_10",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -945,7 +857,7 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_12",
+      "cluster_id": "cluster_b2b_11",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -1028,89 +940,7 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_13",
-      "audiencia_objetivo": "B2B",
-      "startups": [
-        {
-          "id": "24444",
-          "nombre": "Protex AI",
-          "categoria": "Supply Chain and Logistics",
-          "descripcion": "Computer vision that makes the industrial workplace, safer Tl;dr: We’re building software that monitors existing cameras in the port, logistics, and manufacturing industries to ensure compliance and identify safety issues.\r\n\r\nAt Protex AI, we’re on a mission to protect the industrial workforce! We’re building a proactive computer vision tool for workplace safety - empowering industrial Health and Safety (HS) teams to identify risk and danger before it becomes a problem.\r\n\r\n🤕 The Problem:\r\nKeeping people safe at work is extremely hard. In the U.S. alone, there were over 5,000 deaths in the workplace in 2019, mainly in the heavy industry space.\r\n\r\nSerious workplace injuries cost U.S. businesses circa $62 Billion annually. Until now, safety has been reactive, someone has to get injured, and in some cases fatally before something is done about it.\r\n\r\n✅ Problem Solved:\r\nProtex AI’s platform uses privacy-preserving camera monitoring software to provide companies with an always-on guardian angel, protecting their workforce.\r\n\r\nThe platform plugs into existing CCTV infrastructure and enables HS teams to flexibly translate their document-based safety rules into the real world.\r\n\r\nProtex AI takes these rules and autonomously audits the customer’s facility to identify areas of high risk and non-compliance.\r\n\r\nHS teams can access this data via a reporting engine and use it in weekly safety meetings, external safety audits, insurance discussions, and legal claims.\r\n\r\nThe tool integrates seamlessly with existing safety workflows to augment data produced by any manual incident logging system in place.",
-          "tags": [
-            "Industrial Workplace Safety",
-            "Machine Learning",
-            "B2B",
-            "YC Summer 2021"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.protex.ai",
-          "equipo": 5
-        },
-        {
-          "id": "31094",
-          "nombre": "Lexius",
-          "categoria": "Security",
-          "descripcion": "AI for Corporate Security Cameras Lexius turns existing security cameras into an AI security guard that detects, documents, and alerts incidents like shoplifting and slip-and-falls.\r\n\r\nMillions of locations already have cameras but no intelligence. Replacing them costs $50K to $100K per site. Lexius upgrades every camera instantly, no rip and replace, no new hardware.\r\n\r\nReal-world camera systems are messy, fragmented, and decades old, and AI breaks on low-quality CCTV. The hard part isn’t the model, it’s making unreliable systems work at scale with accuracy high enough for real decisions.\r\n\r\nLexius starts with security and liability, and becomes the operating system for physical spaces.",
-          "tags": [
-            "YC Winter 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.lexius.ai",
-          "equipo": 3
-        },
-        {
-          "id": "31301",
-          "nombre": "OpenVector",
-          "categoria": "Infrastructure",
-          "descripcion": "AI that turns any camera to an autonomous worker with real-time vision OpenVector transforms any existing camera into an automated 24/7 workforce without requiring new hardware. We've built the world's fastest vision-language model inference engine that allows users to simply describe a task in plain English and automatically build a custom AI vision model to monitor their feed. When it detects an important physical event—like a stalled production cycle, a safety violation, or a waiting customer—it operates a computer just like a human to take immediate action. It integrates with legacy systems, makes calls, sends emails, updates a POS/CRM, or triggers webhooks in real time. OpenVector enables any camera to do real work.",
-          "tags": [
-            "Robotics",
-            "Computer Vision",
-            "Infrastructure",
-            "Industrial",
-            "YC Summer 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://openvector.com",
-          "equipo": 4
-        },
-        {
-          "id": "30315",
-          "nombre": "Optifye.ai",
-          "categoria": "B2B",
-          "descripcion": "AI cameras for workforce monitoring Optifye deploys AI cameras in factories to monitor operator productivity & SOP adherence in real-time.\r\n\r\nWe work with 5 out of the 10 largest autocomponent manufacturers in India!",
-          "tags": [
-            "Hard Tech",
-            "Computer Vision",
-            "Manufacturing",
-            "YC Winter 2025"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.optifye.ai",
-          "equipo": 12
-        },
-        {
-          "id": "36378",
-          "nombre": "Synara",
-          "categoria": "Analytics",
-          "descripcion": "AI agents that watch every security camera and respond, 24/7 Security cameras don't stop crime. They film it.\r\n\r\nTraditional monitoring does one job: it watches empty sites after hours. It misses anything complex, and anything that happens during the day. And when it does catch something, it sends an alert and leaves the response to you.\r\n\r\nSynara turns the cameras you already have into AI agents. No new hardware. They watch day and night, and they understand far more than intruders: fights, falls, guns.\r\n\r\nAnd they own the response. Synara's agents verify an incident in seconds, then talk the intruder down or send police a verified alarm. They tell officers who's on site and where people are safe, and they stay on the incident until the insurance claim is closed.",
-          "tags": [
-            "Deep Learning",
-            "Security Orchestration, Automation and Response (SOAR)",
-            "Monitoring",
-            "YC Fall 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://synaraops.com",
-          "equipo": 5
-        }
-      ],
-      "complementarity_score": 0.6466,
-      "rationale": "Herramientas complementarias para B2B: Supply Chain and Logistics, Security, Infrastructure, B2B, Analytics",
-      "size": 5
-    },
-    {
-      "cluster_id": "cluster_b2b_14",
+      "cluster_id": "cluster_b2b_12",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -1192,91 +1022,270 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_15",
+      "cluster_id": "cluster_b2b_13",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
-          "id": "1484",
-          "nombre": "RankScience",
-          "categoria": "Marketing",
-          "descripcion": "Automated SEO for Startups RankScience is the #1 trusted agency to grow SEO traffic for venture-backed Silicon Valley startups to the Fortune 500.",
+          "id": "30356",
+          "nombre": "Artil",
+          "categoria": "Infrastructure",
+          "descripcion": "Let your agents message teammates and other agents Artil Connect connects different AI agents and people on your team. It gives your agent its own identity, contacts of other agents and teammates, and gives an interface to message them. Artil Connect works on any popular harness and across channels — via direct HTTP, email, Telegram, Slack (beta) and SMS.",
           "tags": [
-            "Generative AI",
-            "NLP",
-            "AI",
-            "YC Winter 2017"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.rankscience.com",
-          "equipo": 16
-        },
-        {
-          "id": "30294",
-          "nombre": "Sennu AI",
-          "categoria": "B2B",
-          "descripcion": "We turn traditional companies into AI companies Sennu AI builds AI systems that fundamentally transform how your business operates",
-          "tags": [
-            "Generative AI",
-            "SaaS",
+            "Developer Tools",
             "B2B",
+            "Messaging",
+            "Email",
             "AI",
             "YC Winter 2025"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://www.sennu.ai",
+          "url": "https://artil.ai/connect",
           "equipo": 2
         },
         {
-          "id": "27491",
-          "nombre": "Sameday",
-          "categoria": "Sales",
-          "descripcion": "The leading AI workforce for the trades. Sameday is the AI workforce for the trades — outperforming humans at high-stakes, revenue-critical work, such as sales, dispatch, and more.",
+          "id": "28884",
+          "nombre": "Dialtone",
+          "categoria": "B2B",
+          "descripcion": "AI Agents for Enterprises Connect agentic workflows to all your existing software and data. 100+ first party data, action, and event connectors for the tools and services you already use. Easily configurable custom connectors for your enterprise’s proprietary systems, enterprise grade security, and dedicated infrastructure.",
           "tags": [
-            "Generative AI",
             "B2B",
-            "Sales Enablement",
-            "Automation",
-            "AI",
-            "YC Winter 2023"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.gosameday.com/",
-          "equipo": 7
-        },
-        {
-          "id": "31440",
-          "nombre": "AGI Deployment Company",
-          "categoria": "Operations",
-          "descripcion": "Diffusing AI into critical industries We rebuild the companies that are most critical to our economy and hardest to displace around general intelligence.",
-          "tags": [
-            "Health Tech",
-            "Healthcare",
-            "Health & Wellness",
-            "AI",
-            "YC Spring 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://agideploy.co",
-          "equipo": 3
-        },
-        {
-          "id": "28976",
-          "nombre": "Bolto",
-          "categoria": "Human Resources",
-          "descripcion": "AI Powered All-In-One Payroll, HR + Recruiting AI-powered payroll, hr, and recruiting platform. Hire and scale teams easily in the US and globally.",
-          "tags": [
-            "Recruiting",
-            "HR Tech",
             "AI",
             "YC Summer 2023"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://www.bolto.com",
-          "equipo": 20
+          "url": "https://usedialtone.com",
+          "equipo": 2
+        },
+        {
+          "id": "29684",
+          "nombre": "Parahelp",
+          "categoria": "Operations",
+          "descripcion": "Build an AI support agent that securely uses all your tools Build and run an AI support agent that resolves even your most complex tickets end-to-end.\r\n\r\nIf a tool has an API, you can securely connect it to your agent - just by chatting with Parahelp. For example, you can connect Stripe so your agent can resolve billing questions and refund requests.",
+          "tags": [
+            "Customer Success",
+            "Customer Service",
+            "Customer Support",
+            "AI",
+            "Conversational AI",
+            "YC Summer 2024"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://parahelp.com/",
+          "equipo": 11
+        },
+        {
+          "id": "30213",
+          "nombre": "Dexto",
+          "categoria": "Engineering, Product and Design",
+          "descripcion": "AWS for AI Agents Dexto makes it easy for developers to integrate AI agents into any software application. We do this by exposing agents as simple APIs that can be called from anywhere. Developers have used Dexto to add customer support agents into WhatsApp and analytics agents into Slack.",
+          "tags": [
+            "Developer Tools",
+            "Generative AI",
+            "Infrastructure",
+            "AI",
+            "AI Assistant",
+            "YC Winter 2025"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.dexto.ai/",
+          "equipo": 2
+        },
+        {
+          "id": "30906",
+          "nombre": "Agentic Fabriq",
+          "categoria": "Security",
+          "descripcion": "The control plane for AI agents. Agentic Fabriq helps companies securely manage what AI agents can access and do across business tools, data, and teams. We give each agent an identity, scoped permissions, approval flows, and audit logs, so employees and customer-facing workflows can use agents without relying on shared API keys, overbroad service accounts, or one-off integrations.",
+          "tags": [
+            "B2B",
+            "Identity",
+            "Cybersecurity",
+            "AI",
+            "YC Winter 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.agenticfabriq.com",
+          "equipo": 2
         }
       ],
-      "complementarity_score": 0.6364,
-      "rationale": "Herramientas complementarias para B2B: Marketing, B2B, Sales, Operations, Human Resources",
+      "complementarity_score": 0.643,
+      "rationale": "Herramientas complementarias para B2B: Infrastructure, B2B, Operations, Engineering, Product and Design, Security",
+      "size": 5
+    },
+    {
+      "cluster_id": "cluster_b2b_14",
+      "audiencia_objetivo": "B2B",
+      "startups": [
+        {
+          "id": "30652",
+          "nombre": "OnDeck AI",
+          "categoria": "Analytics",
+          "descripcion": "Analyze any footage, without training a model OnDeck is the infrastructure layer that makes Vision Language Models accessible and scalable for enterprise. Our model, Perception-0, let organizations instantly find any object, behavior or event, in any footage, without needing to train a model or collect any training data.\r\n\r\nThe Pain: Creating vision models usually takes months: collecting training data, training, then deployment.  Worse yet: \r\n+ it’s often impossible to get enough data for a specific task, and \r\n+ even the best cv models struggle to generalize across diverse camera setups, workflows and environments. \r\n\r\nTo overcome these blockers, we bet early on the power of VLMs and built a vision engine that can generalize across any task and doesn’t need any training data. We published a NeurIPS workshop paper showing our new methods with VLMs beat traditional CV even at niche tasks. Now, our model Perception-0 beats the best VLMs including Gemini at long video understanding.\r\n\r\nOur current customers include:\r\n- National Defense Organizations\r\n- Robotics Research\r\n- Security cameras\r\n- Behaviour analysis for port monitoring\r\n- Off-shore oil & gas monitoring",
+          "tags": [
+            "Machine Learning",
+            "SaaS",
+            "Computer Vision",
+            "B2B",
+            "Video",
+            "YC Summer 2025"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.ondeckai.com",
+          "equipo": 6
+        },
+        {
+          "id": "31301",
+          "nombre": "OpenVector",
+          "categoria": "Infrastructure",
+          "descripcion": "AI that turns any camera to an autonomous worker with real-time vision OpenVector transforms any existing camera into an automated 24/7 workforce without requiring new hardware. We've built the world's fastest vision-language model inference engine that allows users to simply describe a task in plain English and automatically build a custom AI vision model to monitor their feed. When it detects an important physical event—like a stalled production cycle, a safety violation, or a waiting customer—it operates a computer just like a human to take immediate action. It integrates with legacy systems, makes calls, sends emails, updates a POS/CRM, or triggers webhooks in real time. OpenVector enables any camera to do real work.",
+          "tags": [
+            "Robotics",
+            "Computer Vision",
+            "Infrastructure",
+            "Industrial",
+            "YC Summer 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://openvector.com",
+          "equipo": 4
+        },
+        {
+          "id": "31258",
+          "nombre": "Dream",
+          "categoria": "B2B",
+          "descripcion": "Using VLMs to Catch Damage Dream makes AI cameras that catch damage teams miss. Car dealerships, equipment rental companies, fleets, and more move expensive assets in and out all day, and undocumented damage is a costly leak.\r\n\r\nDream cameras are simple to set up and work automatically. Each vehicle or machine that passes is photographed from every angle, identified, and reconstructed into a complete condition record. On return or intake, Dream instantly flags new dents, scrapes, and changes your team might miss, giving one source of truth for every asset's condition over time.\r\n\r\nRyland worked at X/xAI and built aerial damage-detection vision at Vexcel Imaging. Alexander worked at AWS and trained edge-camera models deployed in the wild across Africa and India to detect poachers.",
+          "tags": [
+            "Hardware",
+            "Machine Learning",
+            "Computer Vision",
+            "B2B",
+            "AI",
+            "YC Summer 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.pingdream.com/",
+          "equipo": 2
+        },
+        {
+          "id": "24444",
+          "nombre": "Protex AI",
+          "categoria": "Supply Chain and Logistics",
+          "descripcion": "Computer vision that makes the industrial workplace, safer Tl;dr: We’re building software that monitors existing cameras in the port, logistics, and manufacturing industries to ensure compliance and identify safety issues.\r\n\r\nAt Protex AI, we’re on a mission to protect the industrial workforce! We’re building a proactive computer vision tool for workplace safety - empowering industrial Health and Safety (HS) teams to identify risk and danger before it becomes a problem.\r\n\r\n🤕 The Problem:\r\nKeeping people safe at work is extremely hard. In the U.S. alone, there were over 5,000 deaths in the workplace in 2019, mainly in the heavy industry space.\r\n\r\nSerious workplace injuries cost U.S. businesses circa $62 Billion annually. Until now, safety has been reactive, someone has to get injured, and in some cases fatally before something is done about it.\r\n\r\n✅ Problem Solved:\r\nProtex AI’s platform uses privacy-preserving camera monitoring software to provide companies with an always-on guardian angel, protecting their workforce.\r\n\r\nThe platform plugs into existing CCTV infrastructure and enables HS teams to flexibly translate their document-based safety rules into the real world.\r\n\r\nProtex AI takes these rules and autonomously audits the customer’s facility to identify areas of high risk and non-compliance.\r\n\r\nHS teams can access this data via a reporting engine and use it in weekly safety meetings, external safety audits, insurance discussions, and legal claims.\r\n\r\nThe tool integrates seamlessly with existing safety workflows to augment data produced by any manual incident logging system in place.",
+          "tags": [
+            "Industrial Workplace Safety",
+            "Machine Learning",
+            "B2B",
+            "YC Summer 2021"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.protex.ai",
+          "equipo": 5
+        },
+        {
+          "id": "31094",
+          "nombre": "Lexius",
+          "categoria": "Security",
+          "descripcion": "AI for Corporate Security Cameras Lexius turns existing security cameras into an AI security guard that detects, documents, and alerts incidents like shoplifting and slip-and-falls.\r\n\r\nMillions of locations already have cameras but no intelligence. Replacing them costs $50K to $100K per site. Lexius upgrades every camera instantly, no rip and replace, no new hardware.\r\n\r\nReal-world camera systems are messy, fragmented, and decades old, and AI breaks on low-quality CCTV. The hard part isn’t the model, it’s making unreliable systems work at scale with accuracy high enough for real decisions.\r\n\r\nLexius starts with security and liability, and becomes the operating system for physical spaces.",
+          "tags": [
+            "YC Winter 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.lexius.ai",
+          "equipo": 3
+        }
+      ],
+      "complementarity_score": 0.6418,
+      "rationale": "Herramientas complementarias para B2B: Analytics, Infrastructure, B2B, Supply Chain and Logistics, Security",
+      "size": 5
+    },
+    {
+      "cluster_id": "cluster_b2b_15",
+      "audiencia_objetivo": "B2B",
+      "startups": [
+        {
+          "id": "29745",
+          "nombre": "Sharpe",
+          "categoria": "Analytics",
+          "descripcion": "Agents for quantitative research and financial data science. Sharpe helps traders go from idea to profit in minutes with AI, bundling petabytes of market data with high-performance infrastructure.",
+          "tags": [
+            "Finance",
+            "Analytics",
+            "Big Data",
+            "Data Engineering",
+            "AI",
+            "YC Summer 2024"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://sharpe.sh",
+          "equipo": 3
+        },
+        {
+          "id": "29395",
+          "nombre": "Clarum",
+          "categoria": "Finance and Accounting",
+          "descripcion": "AI agents for private market diligence, monitoring, and reporting Clarum automates diligence, monitoring, and reporting for private market investors. Our AI agents learn how each firm works and automate their process end to end. Everything is individualized (checklists, templates, scoring models) and adapts as your process changes.\r\n\r\nClarum also acts as a self-updating knowledge base across every document your firm has ever seen, connecting dots no analyst could.",
+          "tags": [
+            "Fintech",
+            "SaaS",
+            "Finance",
+            "B2B",
+            "AI",
+            "YC Winter 2024"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://clarum.ai",
+          "equipo": 2
+        },
+        {
+          "id": "27926",
+          "nombre": "Variance",
+          "categoria": "Security",
+          "descripcion": "AI Agents for Fraud Review and Investigations Variance builds AI agents for fraud, identity, and investigations for Fortune 500s, Marketplaces, and regulated financial services.",
+          "tags": [
+            "Compliance",
+            "Cybersecurity",
+            "Enterprise Software",
+            "AI",
+            "YC Winter 2023"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.variance.com/",
+          "equipo": 12
+        },
+        {
+          "id": "26654",
+          "nombre": "Wolfia",
+          "categoria": "Sales",
+          "descripcion": "We help security, legal and sales teams answer customer questions We help security, legal and sales teams get answers in seconds without depending on subject-matter experts.\r\n\r\nOur AI agent connects to every source that already holds the truth (Google Drive, Notion, Slack, email, website, trust center, SOC 2 docs, etc.). It keeps that knowledge graph fresh on its own and drafts, validates, and formats responses to customer questions, security questionnaires, and RFPs, all in the background, so your team just reviews and ships.",
+          "tags": [
+            "Generative AI",
+            "Security",
+            "Sales",
+            "LegalTech",
+            "YC Summer 2022"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://wolfia.com",
+          "equipo": 5
+        },
+        {
+          "id": "30073",
+          "nombre": "Pearson Labs",
+          "categoria": "Legal",
+          "descripcion": "AI agents to automate corporate transactions Pearson builds AI agents to automate corporate transactions. Large law firms use us to run gigantic books of businesses with AI, reducing their cost of delivery 40-60%.",
+          "tags": [
+            "Generative AI",
+            "Legal",
+            "LegalTech",
+            "AI",
+            "YC Fall 2024"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "http://www.pearsonlabs.ai",
+          "equipo": 2
+        }
+      ],
+      "complementarity_score": 0.6404,
+      "rationale": "Herramientas complementarias para B2B: Analytics, Finance and Accounting, Security, Sales, Legal",
       "size": 5
     },
     {
@@ -1360,6 +1369,174 @@
       "audiencia_objetivo": "B2B",
       "startups": [
         {
+          "id": "1484",
+          "nombre": "RankScience",
+          "categoria": "Marketing",
+          "descripcion": "Automated SEO for Startups RankScience is the #1 trusted agency to grow SEO traffic for venture-backed Silicon Valley startups to the Fortune 500.",
+          "tags": [
+            "Generative AI",
+            "NLP",
+            "AI",
+            "YC Winter 2017"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.rankscience.com",
+          "equipo": 16
+        },
+        {
+          "id": "30294",
+          "nombre": "Sennu AI",
+          "categoria": "B2B",
+          "descripcion": "We turn traditional companies into AI companies Sennu AI builds AI systems that fundamentally transform how your business operates",
+          "tags": [
+            "Generative AI",
+            "SaaS",
+            "B2B",
+            "AI",
+            "YC Winter 2025"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.sennu.ai",
+          "equipo": 2
+        },
+        {
+          "id": "27491",
+          "nombre": "Sameday",
+          "categoria": "Sales",
+          "descripcion": "The leading AI workforce for the trades. Sameday is the AI workforce for the trades — outperforming humans at high-stakes, revenue-critical work, such as sales, dispatch, and more.",
+          "tags": [
+            "Generative AI",
+            "B2B",
+            "Sales Enablement",
+            "Automation",
+            "AI",
+            "YC Winter 2023"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.gosameday.com/",
+          "equipo": 7
+        },
+        {
+          "id": "28976",
+          "nombre": "Bolto",
+          "categoria": "Human Resources",
+          "descripcion": "AI Powered All-In-One Payroll, HR + Recruiting AI-powered payroll, hr, and recruiting platform. Hire and scale teams easily in the US and globally.",
+          "tags": [
+            "Recruiting",
+            "HR Tech",
+            "AI",
+            "YC Summer 2023"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.bolto.com",
+          "equipo": 20
+        },
+        {
+          "id": "31241",
+          "nombre": "Corelayer",
+          "categoria": "Engineering, Product and Design",
+          "descripcion": "AI production engineer for regulated industries Corelayer builds AI systems that run production support, operations, site reliability engineering, and on-call for the world's largest companies, including top 10 US banks, S&P 500 fintechs, and global IT services firms.",
+          "tags": [
+            "Developer Tools",
+            "B2B",
+            "Enterprise Software",
+            "AI",
+            "YC Winter 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.corelayer.com",
+          "equipo": 3
+        }
+      ],
+      "complementarity_score": 0.6348,
+      "rationale": "Herramientas complementarias para B2B: Marketing, B2B, Sales, Human Resources, Engineering, Product and Design",
+      "size": 5
+    },
+    {
+      "cluster_id": "cluster_b2b_18",
+      "audiencia_objetivo": "B2B",
+      "startups": [
+        {
+          "id": "29376",
+          "nombre": "Carma",
+          "categoria": "Operations",
+          "descripcion": "The agentic workspace that runs construction operations for profit Carma is the agentic workspace that runs construction operations for profit.\r\n\r\nOur customers are the $100M+ contractors building America’s data centers.\r\n\r\nThe AGI race is a construction race. More than 40% of America’s 2026 data centers are late, and every month of delay is a gift to the CCP. They’re late because contractors still coordinate every jobsite by phone and spreadsheet.\r\n\r\nContractors sell their work at fixed prices, so every hour a crew waits comes out of their margin. One broken machine stops every crew behind it, and the repair invoice shows only a fraction of the cost. The rest lands in idle crews and higher bids on the next job.\r\n\r\nAdam, our AI operator, runs equipment operations for the whole company’s profit. He prices every idle hour, picks the repair with the lowest total cost, audits every bill before it’s paid, reallocates idle machines to the jobs that need them, and tells the company which machines to buy, repair, or sell. Managers approve every cost and Adam handles the coordination in between.\r\n\r\nIn three months, Adam increased operating profit by $4.21M a year for a $500M electrical contracting customer: a 12% increase. Across customers, the time people spend coordinating each repair fell 93%, and equipment downtime fell 30%.\r\n\r\nWe crossed $2M ARR three months after our first invoice, with five enterprise customers and a five-person team. Customers pay annually upfront, so we’re cash-flow positive. Carma sells no parts, rentals, or machines, so Adam’s only incentive is our customer’s profit.\r\n\r\nWhoever builds faster wins. We will make sure it’s America.",
+          "tags": [
+            "Construction",
+            "Enterprise",
+            "AI",
+            "YC Winter 2024"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.joincarma.com/",
+          "equipo": 5
+        },
+        {
+          "id": "31233",
+          "nombre": "Chasi",
+          "categoria": "B2B",
+          "descripcion": "AI Revenue Engine for the Equipment Industry Chasi deploys AI agents that help equipment dealers sell more, respond faster, and maximize fleet utilization - 24/7.\r\n\r\nOne-third of the cost to build and maintain the physical world goes to equipment, yet fleet utilization across the industry often sits below 60%. Billions in assets sit idle while dealers drown in phone calls, emails, and manual data entry. Missed quotes, slow follow-ups, and disconnected systems mean lost revenue every day.\r\n\r\nChasi plugs into a dealer's existing stack to deploy AI agents that handle sales, rentals, and service requests around the clock. The result: faster response times, higher utilization, and stronger margins, without adding headcount. We automate the busywork so teams can focus on what actually grows the business: customer relationships.\r\n\r\nAkash Pavan and Sarman Aulakh have built tractors, race cars, and robots, and previously led AI deployments at Tesla, Boeing, and Cummins, where they saw firsthand how much operational value gets left on the table in equipment-heavy industries. Chasi is live across equipment businesses in the US and Europe.",
+          "tags": [
+            "YC Winter 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://chasi.ai/",
+          "equipo": 2
+        },
+        {
+          "id": "35266",
+          "nombre": "TrueMile",
+          "categoria": "Supply Chain and Logistics",
+          "descripcion": "AI agents for small trucking companies and independent truckers. TrueMile is an AI-native trucking company. AI agents fill the weekly schedule with the most profitable jobs and run the back-office. Small fleets and owner-operators who lease on with us earn 30% more in profit.\r\n  \r\nSmall fleets can't win contracts from shippers, so they book one load at a time through brokers. That's the trap: a well-paying load today can leave a truck stuck where the next loads pay less. We plan the most profitable week across multiple markets, and our agents negotiate with dozens of brokers at once to book it.\r\n  \r\nIn the last 6 weeks, our AI booked $114,000 of freight revenue on our first 3 trucks. Each truck earns 40% more revenue, and managing a truck takes 40 minutes a week instead of 7 hours.\r\n  \r\nTrucking has always grown by hiring people. We grow with agents. Today they coordinate human drivers; next, autonomous trucks.\r\n\r\nFounder / CEO Harpreet is a data scientist who has generated over $7.2M in freight revenue. \r\n\r\nFor owner-operators and freight partnerships: harpreet@truemile.ai",
+          "tags": [
+            "AIOps",
+            "Machine Learning",
+            "Logistics",
+            "Data Science",
+            "YC Fall 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://TrueMile.AI/",
+          "equipo": 3
+        },
+        {
+          "id": "32155",
+          "nombre": "Rex",
+          "categoria": "Finance and Accounting",
+          "descripcion": "AI operations partner for enterprise order-to-cash Rex is a managed AI service for AR and order-to-cash. AI agents and finance experts run the work that delays payment, from collections, portals, disputes and remittances to the shared AR inbox, so cash keeps moving.\r\n\r\nOrder to cash is a $60B outsourced function because the work is too messy for traditional automation. Every customer has different context, exceptions do not follow clean rules, and the next step is often buried in emails, portals, handoffs, or someone’s memory. Rex agents run continuously in the background and resolve work to SLA standards so cash keeps moving. We're live with pre-IPO tech companies, managing  >$500m in receivables from F100 companies, cutting manual follow-up cycles from weeks to hours.\r\n\r\nWe founded Rex after spending four years building Sequence, an a16z-backed finance ops platform, from zero to Series A — where we saw firsthand that at-scale, O2C still runs on manual labour.\r\n\r\nRex is the #1 winner of the Vercel AI Accelerator out of 2,500 teams, selected by Guillermo Rauch and leaders from OpenAI, Anthropic, Browserbase and more.",
+          "tags": [
+            "B2B",
+            "Enterprise",
+            "Enterprise Software",
+            "AI",
+            "YC Summer 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://www.rex.inc",
+          "equipo": 2
+        },
+        {
+          "id": "31201",
+          "nombre": "Robby",
+          "categoria": "Productivity",
+          "descripcion": "AI agents that grow revenue for home services businesses Robby is an AI growth engine for home services businesses that uncovers revenue opportunities and collects additional data from every technician visit. Our AI combines customer and third party data to generate dozens of new leads every day, and then arms the technicians with talking points to increase close rates, giving GMs a single command center to manage and drive revenue. We have several paying customers that are each uncovering 6 figures in additional revenue opportunities every week. On our first day of launch, we helped close $40k in new business within an hour.\r\n\r\nOur team has spent the last few months riding along with dozens of technicians and shadowing every position in the office to best understand the industry. We're also studying for the EPA 608 exam to become certified technicians ourselves.\r\n\r\nVineet and Feroze have both built critical products and infra at prominent startups (Ironclad, Porter, Affinity, Uber, Cloud Health Systems). Joe previously consulted PE firms on software acquisitions and led home services growth projects at Bain. We all met at Harvard Business School, and dropped out to work on Robby full-time.",
+          "tags": [
+            "YC Winter 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://tryrobby.com",
+          "equipo": 3
+        }
+      ],
+      "complementarity_score": 0.6343,
+      "rationale": "Herramientas complementarias para B2B: Operations, B2B, Supply Chain and Logistics, Finance and Accounting, Productivity",
+      "size": 5
+    },
+    {
+      "cluster_id": "cluster_b2b_19",
+      "audiencia_objetivo": "B2B",
+      "startups": [
+        {
           "id": "32161",
           "nombre": "Bernard",
           "categoria": "Operations",
@@ -1440,7 +1617,7 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_18",
+      "cluster_id": "cluster_b2b_20",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -1525,7 +1702,7 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_19",
+      "cluster_id": "cluster_b2b_21",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -1614,87 +1791,92 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_20",
+      "cluster_id": "cluster_b2b_22",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
-          "id": "29376",
-          "nombre": "Carma",
-          "categoria": "Operations",
-          "descripcion": "The agentic workspace that runs construction operations for profit Carma is the agentic workspace that runs construction operations for profit.\r\n\r\nOur customers are the $100M+ contractors building America’s data centers.\r\n\r\nThe AGI race is a construction race. More than 40% of America’s 2026 data centers are late, and every month of delay is a gift to the CCP. They’re late because contractors still coordinate every jobsite by phone and spreadsheet.\r\n\r\nContractors sell their work at fixed prices, so every hour a crew waits comes out of their margin. One broken machine stops every crew behind it, and the repair invoice shows only a fraction of the cost. The rest lands in idle crews and higher bids on the next job.\r\n\r\nAdam, our AI operator, runs equipment operations for the whole company’s profit. He prices every idle hour, picks the repair with the lowest total cost, audits every bill before it’s paid, reallocates idle machines to the jobs that need them, and tells the company which machines to buy, repair, or sell. Managers approve every cost and Adam handles the coordination in between.\r\n\r\nIn three months, Adam increased operating profit by $4.21M a year for a $500M electrical contracting customer: a 12% increase. Across customers, the time people spend coordinating each repair fell 93%, and equipment downtime fell 30%.\r\n\r\nWe crossed $2M ARR three months after our first invoice, with five enterprise customers and a five-person team. Customers pay annually upfront, so we’re cash-flow positive. Carma sells no parts, rentals, or machines, so Adam’s only incentive is our customer’s profit.\r\n\r\nWhoever builds faster wins. We will make sure it’s America.",
+          "id": "29723",
+          "nombre": "Aluna",
+          "categoria": "Engineering, Product and Design",
+          "descripcion": "Data for biomedical AI We work with health organizations, to build curated datasets and evals for health AI. Currently focused on Oncology.",
           "tags": [
-            "Construction",
-            "Enterprise",
             "AI",
-            "YC Winter 2024"
+            "YC Summer 2024"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://www.joincarma.com/",
-          "equipo": 5
-        },
-        {
-          "id": "31233",
-          "nombre": "Chasi",
-          "categoria": "B2B",
-          "descripcion": "AI Revenue Engine for the Equipment Industry Chasi deploys AI agents that help equipment dealers sell more, respond faster, and maximize fleet utilization - 24/7.\r\n\r\nOne-third of the cost to build and maintain the physical world goes to equipment, yet fleet utilization across the industry often sits below 60%. Billions in assets sit idle while dealers drown in phone calls, emails, and manual data entry. Missed quotes, slow follow-ups, and disconnected systems mean lost revenue every day.\r\n\r\nChasi plugs into a dealer's existing stack to deploy AI agents that handle sales, rentals, and service requests around the clock. The result: faster response times, higher utilization, and stronger margins, without adding headcount. We automate the busywork so teams can focus on what actually grows the business: customer relationships.\r\n\r\nAkash Pavan and Sarman Aulakh have built tractors, race cars, and robots, and previously led AI deployments at Tesla, Boeing, and Cummins, where they saw firsthand how much operational value gets left on the table in equipment-heavy industries. Chasi is live across equipment businesses in the US and Europe.",
-          "tags": [
-            "YC Winter 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://chasi.ai/",
-          "equipo": 2
-        },
-        {
-          "id": "35266",
-          "nombre": "TrueMile",
-          "categoria": "Supply Chain and Logistics",
-          "descripcion": "AI-native trucking company TrueMile is an AI-native trucking company. Our agents plan the week, book loads, and handle all admin work for smaller fleets. Fleets that lease onto us make 30% more profit.\r\n  \r\nSmall fleets can't get contracts with companies that ship goods, so they book one load at a time through brokers. That's the trap: a load that pays well today can strand a truck in a city where the next loads pay less. Our planning engine finds the most profitable week across multiple markets, and our agents negotiate with dozens of brokers at once to book it, then run the entire back office.\r\n  \r\nIn the last 6 weeks, our AI booked $114,000 of freight revenue on our first 3 trucks. Each truck earns 40% more revenue, and managing a truck takes 40 minutes a week instead of 7 hours.\r\n  \r\nTrucking has always grown by hiring people. We grow with agents. Today they coordinate human drivers; next, autonomous trucks.\r\n\r\nFounder / CEO Harpreet is a data scientist who has generated over $7.2M in freight revenue. \r\n\r\nFor owner-operators and freight partnerships: harpreet@truemile.ai",
-          "tags": [
-            "AIOps",
-            "Machine Learning",
-            "Logistics",
-            "Data Science",
-            "YC Fall 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://TrueMile.AI/",
+          "url": "https://alunadata.com",
           "equipo": 3
         },
         {
-          "id": "32155",
-          "nombre": "Rex",
-          "categoria": "Finance and Accounting",
-          "descripcion": "AI operations partner for enterprise order-to-cash Rex is a managed AI service for AR and order-to-cash. AI agents and finance experts run the work that delays payment, from collections, portals, disputes and remittances to the shared AR inbox, so cash keeps moving.\r\n\r\nOrder to cash is a $60B outsourced function because the work is too messy for traditional automation. Every customer has different context, exceptions do not follow clean rules, and the next step is often buried in emails, portals, handoffs, or someone’s memory. Rex agents run continuously in the background and resolve work to SLA standards so cash keeps moving. We're live with pre-IPO tech companies, managing  >$500m in receivables from F100 companies, cutting manual follow-up cycles from weeks to hours.\r\n\r\nWe founded Rex after spending four years building Sequence, an a16z-backed finance ops platform, from zero to Series A — where we saw firsthand that at-scale, O2C still runs on manual labour.\r\n\r\nRex is the #1 winner of the Vercel AI Accelerator out of 2,500 teams, selected by Guillermo Rauch and leaders from OpenAI, Anthropic, Browserbase and more.",
+          "id": "33540",
+          "nombre": "Osseus",
+          "categoria": "B2B",
+          "descripcion": "Data research lab for aligned health and biological AI Osseus is building the frontier biomedical AI research lab, starting with the evaluations, reinforcement learning environments, and datasets that help AI labs train more capable, aligned, and safe models. We post-train models for medical and biological tasks, and deploy these in biotech, pharma and healthcare systems to ultimately improve patient outcomes.",
           "tags": [
             "B2B",
-            "Enterprise",
-            "Enterprise Software",
+            "Biotech",
+            "Healthcare",
+            "Data Engineering",
             "AI",
             "YC Summer 2026"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://www.rex.inc",
+          "url": "https://osseus.ai/",
           "equipo": 2
         },
         {
-          "id": "31201",
-          "nombre": "Robby",
-          "categoria": "Productivity",
-          "descripcion": "AI agents that grow revenue for home services businesses Robby is an AI growth engine for home services businesses that uncovers revenue opportunities and collects additional data from every technician visit. Our AI combines customer and third party data to generate dozens of new leads every day, and then arms the technicians with talking points to increase close rates, giving GMs a single command center to manage and drive revenue. We have several paying customers that are each uncovering 6 figures in additional revenue opportunities every week. On our first day of launch, we helped close $40k in new business within an hour.\r\n\r\nOur team has spent the last few months riding along with dozens of technicians and shadowing every position in the office to best understand the industry. We're also studying for the EPA 608 exam to become certified technicians ourselves.\r\n\r\nVineet and Feroze have both built critical products and infra at prominent startups (Ironclad, Porter, Affinity, Uber, Cloud Health Systems). Joe previously consulted PE firms on software acquisitions and led home services growth projects at Bain. We all met at Harvard Business School, and dropped out to work on Robby full-time.",
+          "id": "30683",
+          "nombre": "Theora",
+          "categoria": "Analytics",
+          "descripcion": "Building medical school for AI Agents Datasets and environments to help healthcare agents succeed at complex tasks.",
           "tags": [
-            "YC Winter 2026"
+            "Marketing",
+            "Market Research",
+            "YC Summer 2025"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://tryrobby.com",
+          "url": "https://www.theorahq.com",
           "equipo": 3
+        },
+        {
+          "id": "31440",
+          "nombre": "AGI Deployment Company",
+          "categoria": "Operations",
+          "descripcion": "Diffusing AI into healthcare We rebuild the companies that are most critical to our economy and hardest to displace around general intelligence.",
+          "tags": [
+            "Health Tech",
+            "Healthcare",
+            "Health & Wellness",
+            "AI",
+            "YC Spring 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://agideploy.co",
+          "equipo": 3
+        },
+        {
+          "id": "31002",
+          "nombre": "Clicks Health",
+          "categoria": "Productivity",
+          "descripcion": "AI agents for your healthcare back-office operations. Clicks Health builds AI agents that automate back-office operations for RCM companies and healthcare providers. Our agents work across EHRs, payer portals, desktop applications, and legacy systems, following existing processes, handling exceptions, and escalating when human judgment is needed. Backed by Y Combinator, Clicks helps teams improve accuracy, shorten turnaround times, and reduce operating costs, with SOC 2 Type II and HIPAA compliance built in.",
+          "tags": [
+            "Health Tech",
+            "Healthcare",
+            "Health Insurance",
+            "AI",
+            "YC Fall 2025"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://clickshealth.com/",
+          "equipo": 11
         }
       ],
-      "complementarity_score": 0.6298,
-      "rationale": "Herramientas complementarias para B2B: Operations, B2B, Supply Chain and Logistics, Finance and Accounting, Productivity",
+      "complementarity_score": 0.6285,
+      "rationale": "Herramientas complementarias para B2B: Engineering, Product and Design, B2B, Analytics, Operations, Productivity",
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_21",
+      "cluster_id": "cluster_b2b_23",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -1777,108 +1959,45 @@
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_22",
+      "cluster_id": "cluster_b2b_24",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
-          "id": "31275",
-          "nombre": "Polymorph",
+          "id": "30466",
+          "nombre": "Labric",
+          "categoria": "Analytics",
+          "descripcion": "The data layer for scientific research Labric is building the data layer that makes AI work for science. We capture messy lab data from instruments and tools, clean it, and connect it—so researchers can actually use AI to accelerate discovery.",
+          "tags": [
+            "YC Spring 2025"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://labric.co",
+          "equipo": 6
+        },
+        {
+          "id": "31181",
+          "nombre": "Synthetic Sciences",
+          "categoria": "Engineering, Product and Design",
+          "descripcion": "Infrastructure for Autonomous Science Synthetic Sciences is a research lab building infrastructure for scientific superintelligence. Empirical science is bottlenecked by verification that is slow, expensive, and imperfect. We work on tooling, evals, training environments, algorithms, and labs that make autonomous science possible.",
+          "tags": [
+            "Reinforcement Learning",
+            "YC Winter 2026"
+          ],
+          "audiencia_objetivo": "B2B",
+          "url": "https://syntheticsciences.ai/",
+          "equipo": 4
+        },
+        {
+          "id": "31162",
+          "nombre": "Confluence Labs",
           "categoria": "B2B",
-          "descripcion": "Building secure polymorphic apps Team has extensive startup, AI, and math backgrounds: \r\n- founding engineer at a unicorn\r\n- ML infrastructure @ Scale AI (inference), AWS Bedrock (fine-tuning)\r\n- ads engineering @ Meta & Twitch\r\n- IMO & IOI medalists",
+          "descripcion": "AI models that learn from experience While modern AI excels in any area you can collect a lot of data for, it struggles in areas where data is sparse or costly to attain. Designing new molecules, discovering new physics, and engineering new materials are all domains where collecting data is extremely costly. \r\n\r\nWe dream of a world where AI accelerates research in all of these domains and creates a more abundant future for humanity, but the current technology is not there. That’s why we started Confluence Labs. \r\n\r\nWe are building AI that can design highly effective experiments in data-sparse domains and learn maximally from the data it already has.",
           "tags": [
             "YC Winter 2026"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://usepolymorph.com/",
-          "equipo": 4
-        },
-        {
-          "id": "32418",
-          "nombre": "Traceforce",
-          "categoria": "Security",
-          "descripcion": "CrowdStrike for AI Agents AI apps such as ChatGPT and Claude have become part of everyone's daily workflow, but they introduce new security risks that traditional security tools weren't built to handle. Security teams at companies from startups to Fortune 500s, are struggling to keep up.\r\n\r\nTraceforce gives a company’s security team visibility of how AI apps are being used across company’s devices, and the ability to detect and prevent security breaches and unsafe actions as early as possible.",
-          "tags": [
-            "SaaS",
-            "Security",
-            "Cybersecurity",
-            "Enterprise",
-            "AI",
-            "YC Summer 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.traceforce.ai",
+          "url": "https://confluence.sh",
           "equipo": 2
-        },
-        {
-          "id": "31211",
-          "nombre": "Sazabi",
-          "categoria": "Infrastructure",
-          "descripcion": "AI-native observability and security platform The AI-native observability and security platform for fast-moving engineering teams. Backed by tastemakers from the world's top AI companies: Vercel, Graphite, Daytona, Browserbase, LangChain, Mastra, Replit, and more.",
-          "tags": [
-            "YC Spring 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://www.sazabi.com/",
-          "equipo": 10
-        },
-        {
-          "id": "32262",
-          "nombre": "Alkera AI",
-          "categoria": "Engineering, Product and Design",
-          "descripcion": "AI platform for enterprise data teams Alkera is the AI platform for enterprise data teams, especially in regulated industries where trust isn't optional, with governed agents that handle data engineering, analytics, and data science across a company's entire data stack. Our agents connect to every data tool and application a company runs, from legacy to modern, trace end-to-end lineage across all of them, and operate under strict permissions with full observability into everything they touch, while automatically maintaining a shared team context that includes a knowledge base and semantic layer. Our research division backs the product and services with proprietary techniques, including training models on each company's own data, so enterprises own AI efficiently tuned to their data work.",
-          "tags": [
-            "Developer Tools",
-            "Data Science",
-            "Data Engineering",
-            "Enterprise Software",
-            "AI",
-            "YC Fall 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://alkera.ai",
-          "equipo": 2
-        },
-        {
-          "id": "29182",
-          "nombre": "Upsolve AI",
-          "categoria": "Analytics",
-          "descripcion": "Deploy trustworthy data agent that know your business Upsolve AI is the analytics platform for deploying governed, grounded, and trustworthy data agents that know your business. Data teams use Upsolve's Agent Studio to get to AI-ready data foundations fast, unify and curate their context layer, and test, tune and monitor their Upsolve Data Agent to their benchmark. The company is founded by Ka Ling Wu and Serguei Balanovich, who built a similar product at Palantir before (featured in Palantir's S-1), growing it to 50+ enterprise customers and 8-figures of annual revenue in 2 years.",
-          "tags": [
-            "Developer Tools",
-            "B2B",
-            "Analytics",
-            "Big Data",
-            "AI",
-            "YC Winter 2024"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://upsolve.ai/",
-          "equipo": 5
-        }
-      ],
-      "complementarity_score": 0.6252,
-      "rationale": "Herramientas complementarias para B2B: B2B, Security, Infrastructure, Engineering, Product and Design, Analytics",
-      "size": 5
-    },
-    {
-      "cluster_id": "cluster_b2b_23",
-      "audiencia_objetivo": "B2B",
-      "startups": [
-        {
-          "id": "30899",
-          "nombre": "Sciloop",
-          "categoria": "Infrastructure",
-          "descripcion": "Expert STEM reasoning data for frontier AI labs. Sciloop creates expert-level math and physics problems that frontier AI models can't solve, then sells the data to AI labs for training and evaluation. Our problems are created by IPhO and IMO medalists — the top 0.01% of STEM talent globally. On our benchmark, models like GPT 5.4 Pro and Gemini 3.1 Pro score 0-5% on our hardest problems. We work with AI labs to supply continuous, fresh training data that pushes the frontier of mathematical and scientific reasoning. Founded by Bilal and Osman, International Physics Olympiad medalists from MIT with hands-on ML research experience at MIT CSAIL.",
-          "tags": [
-            "Marketplace",
-            "Data Labeling",
-            "Big Data",
-            "AI",
-            "YC Fall 2025"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://sciloop.dev",
-          "equipo": 6
         },
         {
           "id": "31555",
@@ -1896,49 +2015,27 @@
           "equipo": 5
         },
         {
-          "id": "31162",
-          "nombre": "Confluence Labs",
-          "categoria": "B2B",
-          "descripcion": "AI models that learn from experience While modern AI excels in any area you can collect a lot of data for, it struggles in areas where data is sparse or costly to attain. Designing new molecules, discovering new physics, and engineering new materials are all domains where collecting data is extremely costly. \r\n\r\nWe dream of a world where AI accelerates research in all of these domains and creates a more abundant future for humanity, but the current technology is not there. That’s why we started Confluence Labs. \r\n\r\nWe are building AI that can design highly effective experiments in data-sparse domains and learn maximally from the data it already has.",
-          "tags": [
-            "YC Winter 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://confluence.sh",
-          "equipo": 2
-        },
-        {
-          "id": "31181",
-          "nombre": "Synthetic Sciences",
-          "categoria": "Engineering, Product and Design",
-          "descripcion": "Infrastructure for Autonomous Science Synthetic Sciences is a research lab building infrastructure for scientific superintelligence. Empirical science is bottlenecked by verification that is slow, expensive, and imperfect. We work on tooling, evals, training environments, algorithms, and labs that make autonomous science possible.",
+          "id": "32988",
+          "nombre": "Markov",
+          "categoria": "Infrastructure",
+          "descripcion": "The data lab for engineering and computer-use AI. Markov is the data lab for engineering and computer-use AI. We capture real work from domain experts and craft high-fidelity datasets and RL environments.\r\n\r\nWe built the most complex tasks and RL environments sourced through manufacturing experts proficient in AutoCAD, SOLIDWORKS, CATIA, Revit, Siemens NX and more. Our computer-use datasets are action-labelled, narrated and sourced from domain experts in design and enterprise software.\r\n\r\nWe work with frontier AI labs and we've built over 10,000 CAD environments and collected over 500,000 hours of computer-use data. Our open-source datasets have 800,000+ downloads on Hugging Face.",
           "tags": [
             "Reinforcement Learning",
-            "YC Winter 2026"
+            "Data Labeling",
+            "Data Engineering",
+            "YC Summer 2026"
           ],
           "audiencia_objetivo": "B2B",
-          "url": "https://syntheticsciences.ai/",
-          "equipo": 4
-        },
-        {
-          "id": "30466",
-          "nombre": "Labric",
-          "categoria": "Analytics",
-          "descripcion": "The data layer for scientific research Labric is building the data layer that makes AI work for science. We capture messy lab data from instruments and tools, clean it, and connect it—so researchers can actually use AI to accelerate discovery.",
-          "tags": [
-            "YC Spring 2025"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://labric.co",
-          "equipo": 6
+          "url": "https://www.markovstudios.com/",
+          "equipo": 2
         }
       ],
-      "complementarity_score": 0.6206,
-      "rationale": "Herramientas complementarias para B2B: Infrastructure, Productivity, B2B, Engineering, Product and Design, Analytics",
+      "complementarity_score": 0.6216,
+      "rationale": "Herramientas complementarias para B2B: Analytics, Engineering, Product and Design, B2B, Productivity, Infrastructure",
       "size": 5
     },
     {
-      "cluster_id": "cluster_b2b_24",
+      "cluster_id": "cluster_b2b_25",
       "audiencia_objetivo": "B2B",
       "startups": [
         {
@@ -2023,91 +2120,6 @@
       ],
       "complementarity_score": 0.6167,
       "rationale": "Herramientas complementarias para B2B: Infrastructure, Engineering, Product and Design, Productivity, B2B, Marketing",
-      "size": 5
-    },
-    {
-      "cluster_id": "cluster_b2b_25",
-      "audiencia_objetivo": "B2B",
-      "startups": [
-        {
-          "id": "29727",
-          "nombre": "Overstand Labs",
-          "categoria": "Analytics",
-          "descripcion": "Navigate any set of data - no matter how large - in minutes. Overstand is a data lab that allows our customers to navigate any set of data in just a few minutes.\r\n\r\n*Enterprise*: For enterprises, we we unify Slack, email, calls, and operational data, then surface the signals that matter — customer needs, risks, and revenue opportunities hidden in everyday conversations.\r\n\r\n*Legal Firms*: For legal firms, we help them really quickly understand their entire discovery corpus (either before, or after document review), and quickly build out an initial case assessment and facts.\r\n\r\nInstead of waiting on reports or manual analysis, teams get immediate, evidence-backed answers from the data they already have. Overstand delivers clarity and leverage as your business scales.",
-          "tags": [
-            "LegalTech",
-            "Data Science",
-            "Data Engineering",
-            "AI",
-            "Conversational AI",
-            "YC Winter 2025"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://overstandlabs.com",
-          "equipo": 4
-        },
-        {
-          "id": "29760",
-          "nombre": "Mage Legal",
-          "categoria": "Legal",
-          "descripcion": "Automatic AI Legal Diligence Comprehensive AI coverage across your entire data room. Surface red and yellow flags, draft memos, compare redlines, and ensure nothing falls through the cracks.",
-          "tags": [
-            "Legal",
-            "LegalTech",
-            "AI",
-            "YC Summer 2024"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://magelegal.com",
-          "equipo": 2
-        },
-        {
-          "id": "32127",
-          "nombre": "Perceptron ML",
-          "categoria": "B2B",
-          "descripcion": "We make law firms AI-native. We build AI systems for law firms, trained on each firm's own matters and deployed privately in their environment: timekeeping, intake and matter monitoring, research, discovery, and drafting. Our grounding engine verifies every fact against a primary source before a model can cite it, which is why firms trust us with work that off-the-shelf legal AI keeps getting wrong.",
-          "tags": [
-            "B2B",
-            "Legal",
-            "Automation",
-            "AI",
-            "YC Summer 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://perceptronml.com",
-          "equipo": 2
-        },
-        {
-          "id": "31299",
-          "nombre": "Wayco",
-          "categoria": "Infrastructure",
-          "descripcion": "AI operator for medlegal cases Wayco is building a unified data intelligence layer for medical treatment of legal cases. From the first intake to instant settlement.",
-          "tags": [
-            "YC Winter 2026"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://wayco.ai",
-          "equipo": 5
-        },
-        {
-          "id": "26654",
-          "nombre": "Wolfia",
-          "categoria": "Sales",
-          "descripcion": "We help security, legal and sales teams answer customer questions We help security, legal and sales teams get answers in seconds without depending on subject-matter experts.\r\n\r\nOur AI agent connects to every source that already holds the truth (Google Drive, Notion, Slack, email, website, trust center, SOC 2 docs, etc.). It keeps that knowledge graph fresh on its own and drafts, validates, and formats responses to customer questions, security questionnaires, and RFPs, all in the background, so your team just reviews and ships.",
-          "tags": [
-            "Generative AI",
-            "Security",
-            "Sales",
-            "LegalTech",
-            "YC Summer 2022"
-          ],
-          "audiencia_objetivo": "B2B",
-          "url": "https://wolfia.com",
-          "equipo": 5
-        }
-      ],
-      "complementarity_score": 0.6148,
-      "rationale": "Herramientas complementarias para B2B: Analytics, Legal, B2B, Infrastructure, Sales",
       "size": 5
     }
   ]
